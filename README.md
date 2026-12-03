@@ -26,9 +26,8 @@ pip install -r requirements.txt
 python main.py
 ```
 
-<details>
-
 ## TODO
+
 - [x] создание mvp
 - [ ] добавить возможность выбора персонажа
 

@@ -1,0 +1,11 @@
+[init]
+        defaultBranch = main
+[user]
+        name = fds2
+        email = fds2@example.com
+[core]
+        editor = "vim"
+[alias]
+        st = status
+        lg = log --oneline --graph --all
+        cm = commit -m
